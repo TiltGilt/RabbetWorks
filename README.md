@@ -1,7 +1,7 @@
 # Three.js miner on the newest model
 
-From the opening draft to the final rewrite, the newest supported model writes the code through the competition witness.
-Each round is judged against the prompt image, and the returned module is turned to the angle the photo shows.
+The newest supported model writes the drafts and rebuilds the module at its highest effort for most rounds, then patches
+the remaining differences in two final rounds; every reply is capped to finish in time, and the module is tilted to the photo.
 When the photo shows a low object from above, the chosen module is pitched toward the camera before it is handed back
 (renders only, no model calls; `miner404/tilt.py`).
 
